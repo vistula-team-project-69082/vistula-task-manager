@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 16px;
+      background: #f4f6f8;
+      color: #222;
+    }
+    h1 { margin-bottom: 4px; }
+    #task-form {
+      background: #fff;
+      padding: 16px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 20px 0;
+    }
+    input, textarea, button { font-size: 15px; padding: 8px; }
+    button { cursor: pointer; border: none; border-radius: 6px; }
+    #task-submit { background: #2563eb; color: #fff; }
+    #cancel-edit { background: #ddd; }
+    #status-message { min-height: 20px; font-weight: bold; }
+    .error { color: #c62828; }
+    .success { color: #2e7d32; }
+    .task-item {
+      background: #fff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .task-item.done .task-title { text-decoration: line-through; color: #888; }
+    .task-title { font-weight: bold; font-size: 17px; margin: 0 0 4px; }
+    .task-description { margin: 0 0 6px; color: #555; }
+    .task-status { font-size: 13px; }
+    .task-buttons { margin-top: 8px; display: flex; gap: 6px; }
+    .edit-task { background: #fbbf24; }
+    .delete-task { background: #ef4444; color: #fff; }
+    .toggle-task { background: #10b981; color: #fff; }
+  </style>
+</head>
+<body>
+
+  <h1>Task Manager</h1>
+  <p>Student ID: <span id="student-id">69082</span></p>
+  <p><a id="contribution-link" href="contribution.html">Team Contribution page</a></p>
+
+  <form id="task-form">
+    <input type="text" id="task-title" placeholder="Task title" required>
+    <textarea id="task-description" placeholder="Task description (optional)"></textarea>
+    <button type="submit" id="task-submit">Add Task</button>
+    <button type="button" id="cancel-edit" hidden>Cancel editing</button>
+  </form>
+
+  <p id="status-message"></p>
+
+  <div id="task-list"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
