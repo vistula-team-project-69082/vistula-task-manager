@@ -17,8 +17,10 @@ Users can display, add, edit, complete/uncomplete and delete tasks. All tasks ar
 
 ## Team Collaboration (Pull Requests)
 
-- **Pull Request I received (merged into my repository):** _link will be added_
-- **Pull Request I created (merged into my partner's repository):** _link will be added_
+- **Pull Request I received (merged into my repository):** https://github.com/vistula-team-project-69082/vistula-task-manager/pull/1
+- **Pull Request I created (merged into the partner repository):** https://github.com/zehra4602/vistula-task-manager/pull/1
+
+> **Note:** The collaboration was simulated by me. I could not complete it with a partner, so I used my second GitHub account (`zehra4602`) to create and merge the Pull Requests, as allowed by the instructor for students without a partner.
 
 ## Technologies
 
